@@ -221,16 +221,14 @@ function prependNotif(n){
 })();
 // -------------------------------
 // Logout
-// -------------------------------
 const logoutBtn = document.getElementById("logoutBtn");
 logoutBtn.addEventListener("click", () => {
   sessionStorage.removeItem("loggedInUser");
-  window.location.href = "login.html";
+  window.location.href = "index.html"; // login page
 });
 
-// -------------------------------
 // Redirect to login if not logged in
-// -------------------------------
 if(!sessionStorage.getItem("loggedInUser")){
-  window.location.href = "login.html";
+  window.location.href = "index.html"; // login page
 }
+
